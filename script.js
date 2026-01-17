@@ -3,7 +3,7 @@ function updateAltTags() {
 
     for(var i = 0; i < imgs.length; i++) {
         let alt = imgs[i].getAttribute('alt')
-        if (alt != "") {
+        if (alt) {
             imgs[i].setAttribute('title', alt)
         }
     }
